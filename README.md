@@ -1,11 +1,19 @@
-<div align="center">
+# NovaBank AI
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+NovaBank AI is a modern, intelligent banking dashboard designed to help users take control of their finances using the power of Google Gemini.
 
-  <h1>Built with AI Studio</h2>
+## Key Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+*   **🤖 AI Financial Advisor**: Integrated chat interface powered by `gemini-2.5-flash` to answer questions about spending, budgeting, and financial literacy.
+*   **💡 Smart Spending Insights**: Automated analysis of transaction history to identify trends, top spending categories, and actionable advice.
+*   **🎯 Financial Goals**: Create and track savings goals with visual progress bars and deadline calculations.
+*   **📊 Interactive Dashboard**: Real-time overview of balance, income, expenses, and category breakdowns using Recharts.
+*   **🔍 Advanced Transaction Management**: Filter transactions by date range, category, and type, with sorting capabilities.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+*   **Frontend**: React 19, TypeScript
+*   **Styling**: Tailwind CSS
+*   **AI**: Google GenAI SDK (`@google/genai`)
+*   **Icons**: Lucide React
+*   **Charts**: Recharts

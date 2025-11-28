@@ -1,0 +1,5 @@
+{
+  "name": "NovaBank AI",
+  "description": "An intelligent personal finance dashboard powered by Gemini 2.5. Features an AI Advisor chat, automated spending insights, financial goal tracking, and interactive transaction management.",
+  "requestFramePermissions": []
+}
